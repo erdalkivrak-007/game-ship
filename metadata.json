@@ -1,0 +1,6 @@
+{
+  "name": "River Raid 3D",
+  "description": "Atari 2600 klasiği River Raid'in 60 FPS prosedürel Low-Poly 3B Three.js uyarlaması.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

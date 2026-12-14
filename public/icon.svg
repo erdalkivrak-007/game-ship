@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="88" fill="#151b2b"/>
+  <!-- River Canyon Banks -->
+  <rect x="0" y="0" width="118" height="512" fill="#45a33b"/>
+  <rect x="394" y="0" width="118" height="512" fill="#45a33b"/>
+  <rect x="118" y="0" width="22" height="512" fill="#7b5e36"/>
+  <rect x="372" y="0" width="22" height="512" fill="#7b5e36"/>
+  <!-- Blue Atari River -->
+  <rect x="140" y="0" width="232" height="512" fill="#2249c8"/>
+  <!-- Retro Water Shimmer -->
+  <rect x="168" y="88" width="76" height="14" rx="4" fill="#7ac5f0" opacity="0.45"/>
+  <rect x="260" y="164" width="84" height="14" rx="4" fill="#7ac5f0" opacity="0.38"/>
+  <rect x="174" y="388" width="96" height="14" rx="4" fill="#7ac5f0" opacity="0.4"/>
+  <!-- Fighter Jet Shadow -->
+  <polygon points="266,118 292,202 384,274 384,308 292,282 288,348 330,382 330,404 266,384 202,404 202,382 244,348 240,282 148,308 148,274 240,202" fill="#0d1626" opacity="0.45"/>
+  <!-- Iconic Atari Fighter Jet -->
+  <polygon points="256,98 282,188 378,262 378,298 282,270 278,340 322,374 322,398 256,376 190,398 190,374 234,340 230,270 134,298 134,262 230,188" fill="#f4f5f0" stroke="#151b2b" stroke-width="10" stroke-linejoin="round"/>
+  <!-- Yellow Nose & Center Stripe -->
+  <polygon points="256,98 276,166 236,166" fill="#facc15"/>
+  <!-- Wingtip Red Pods -->
+  <rect x="132" y="256" width="18" height="48" rx="4" fill="#d93829"/>
+  <rect x="362" y="256" width="18" height="48" rx="4" fill="#d93829"/>
+  <!-- Glossy Cockpit -->
+  <rect x="242" y="182" width="28" height="68" rx="10" fill="#16263b"/>
+  <!-- Afterburner Flame -->
+  <polygon points="240,386 272,386 256,438" fill="#ff7b1c"/>
+  <polygon points="247,386 265,386 256,418" fill="#fde047"/>
+</svg>
